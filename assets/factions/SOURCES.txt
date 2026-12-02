@@ -1,0 +1,13 @@
+Transformers faction insignias
+
+Downloaded from TFWiki: https://tfwiki.net/wiki/Insignia/Gallery
+Transformers names and insignias are trademarks of Hasbro/Takara Tomy.
+Used for identification in this unofficial fan parody.
+
+autobots.png: https://tfwiki.net/mediawiki/images2/f/fe/Symbol_autobot_reg.png
+decepticons.png: https://tfwiki.net/mediawiki/images2/8/8d/Symbol_decept_reg.png
+maximals.png: https://tfwiki.net/mediawiki/images2/3/33/Maximal_symbol.png
+predacons.png: https://tfwiki.net/mediawiki/images2/0/01/Predacon_symbol.png
+vehicons.png: https://tfwiki.net/mediawiki/images2/5/58/Vehicon_symbol.png
+wreckers.png: https://tfwiki.net/mediawiki/images2/d/d8/Wreckers_symbol.png
+mercenaries.png: https://tfwiki.net/mediawiki/images2/c/c8/Mercenary-Symbol.png
